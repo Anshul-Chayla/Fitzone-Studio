@@ -314,21 +314,22 @@ function Contact() {
           Studio.
         </p>
 
-        <div className="contact-details">
-          <div>
-            <span>LOCATION</span>
-            <strong>New York, USA</strong>
-          </div>
-          <div>
-            <span>EMAIL</span>
-            <strong>hello@fitzonestudio.com</strong>
-          </div>
-          <div>
-            <span>PHONE</span>
-            <strong>+1 212 555 0198</strong>
-          </div>
-        </div>
-      </div>
+       <div className="contact-details">
+  <div>
+    <span>LOCATION</span>
+    <strong>Rajasthan, India</strong>
+  </div>
+
+  <div>
+    <span>EMAIL</span>
+    <strong>test@gmail.com</strong>
+  </div>
+
+  <div>
+    <span>PHONE</span>
+    <strong>+91 90000 00000</strong>
+  </div>
+</div>
 
       <form className="contact-form" onSubmit={handleSubmit}>
         <h3>BOOK YOUR FREE TRIAL</h3>
@@ -431,7 +432,7 @@ function Footer() {
         <div className="footer-links">
           <h4>GET IN TOUCH</h4>
           <a href="mailto:hello@fitzonestudio.com">Email Us</a>
-          <a href="tel:+12125550198">Call Us</a>
+          <a href="tel:+919000000000">Call Us</a>
           <a href="#contact">Book a Free Trial</a>
         </div>
       </div>
@@ -445,7 +446,7 @@ function Footer() {
 }
 
 function WhatsAppButton() {
-  const phoneNumber = "12125550198";
+  const phoneNumber = '919000000000'
   const message = encodeURIComponent(
     "Hi FitZone Studio! I would like to know more about your membership plans.",
   );
