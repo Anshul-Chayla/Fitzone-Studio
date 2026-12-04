@@ -267,19 +267,19 @@ function Trainers() {
 }
 
 
+
 function Contact() {
   const [status, setStatus] = useState("idle");
 
   async function handleSubmit(event) {
     event.preventDefault();
-
     setStatus("sending");
 
     const form = event.currentTarget;
     const formData = new FormData(form);
 
     try {
-      const response = await fetch("https://formspree.io/f/mbgyrbyk", {
+      const response = await fetch("https://formspree.io/f/YOUR_FORM_ID", {
         method: "POST",
         body: formData,
         headers: {
@@ -314,22 +314,23 @@ function Contact() {
           Studio.
         </p>
 
-       <div className="contact-details">
-  <div>
-    <span>LOCATION</span>
-    <strong>Rajasthan, India</strong>
-  </div>
+        <div className="contact-details">
+          <div>
+            <span>LOCATION</span>
+            <strong>Rajasthan, India</strong>
+          </div>
 
-  <div>
-    <span>EMAIL</span>
-    <strong>test@gmail.com</strong>
-  </div>
+          <div>
+            <span>EMAIL</span>
+            <strong>test@gmail.com</strong>
+          </div>
 
-  <div>
-    <span>PHONE</span>
-    <strong>+91 90000 00000</strong>
-  </div>
-</div>
+          <div>
+            <span>PHONE</span>
+            <strong>+91 90000 00000</strong>
+          </div>
+        </div>
+      </div>
 
       <form className="contact-form" onSubmit={handleSubmit}>
         <h3>BOOK YOUR FREE TRIAL</h3>
@@ -389,9 +390,7 @@ function Contact() {
         </button>
 
         {status === "success" && (
-          <p className="form-success">
-            Thank you! Your request has been submitted.
-          </p>
+          <p className="form-success">Your request has been submitted!</p>
         )}
 
         {status === "error" && (
